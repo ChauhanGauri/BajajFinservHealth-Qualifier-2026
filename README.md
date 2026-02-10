@@ -1,30 +1,34 @@
-# Chitkara Qualifier 1 - REST API Implementation
+# Chitkara Qualifier 1 – REST API Implementation
 
-[cite_start]This repository contains the source code for the Qualifier 1 exam (Class of 2027)[cite: 3]. It features a robust Node.js backend implementing specific mathematical logic and AI integration.
+This repository contains the source code for **Qualifier 1 (Class of 2027)**.  
+It implements a robust Node.js REST API as per the given problem statement, including mathematical operations and external AI integration.
+
+---
 
 ## 🚀 Features
-- [cite_start]**Strict API Response Structure**: Adheres to the mandatory format containing `is_success`, `official_email`, and `data`[cite: 36, 39, 40, 41].
-- **Mathematical Logic**:
-  - [cite_start]**Fibonacci**: Generates a series based on a given integer[cite: 34].
-  - [cite_start]**Prime**: Filters an array for prime numbers[cite: 34].
-  - [cite_start]**LCM/HCF**: Calculates values from an integer array[cite: 34].
-- [cite_start]**AI Integration**: Integrates Google Gemini API to provide single-word answers to queries[cite: 100].
-- [cite_start]**Security Guardrails**: Implemented using `helmet` for HTTP headers and payload size limits[cite: 13, 18].
-- [cite_start]**Robust Error Handling**: Graceful handling of invalid inputs and boundary conditions without server crashes[cite: 12, 17].
+
+- **Strict API Response Structure**
+  - All responses include `is_success`, `official_email`, and `data`
+- **Mathematical Logic APIs**
+  - **Fibonacci**: Generates a Fibonacci series for a given integer
+  - **Prime**: Filters prime numbers from an integer array
+  - **LCM / HCF**: Calculates LCM or HCF from an integer array
+- **AI Integration**
+  - Uses **Google Gemini API** to return a **single-word answer** for a given question
+- **Robust Error Handling**
+  - Validates inputs
+  - Handles boundary and invalid cases gracefully
+  - Ensures no server crashes
+- **Security & Stability**
+  - CORS enabled
+  - Safe request handling
+
+---
 
 ## 🛠 Tech Stack
-- [cite_start]**Runtime**: Node.js [cite: 26]
-- [cite_start]**Framework**: Express.js [cite: 29]
-- [cite_start]**AI SDK**: @google/generative-ai [cite: 100]
-- [cite_start]**Security**: Helmet, CORS [cite: 13, 14]
 
-## 📌 API Endpoints
+- **Runtime**: Node.js
+- **Framework**: Express.js
+- **AI SDK**: `@google/generative-ai`
+- **Other Libraries**: dotenv, cors
 
-### 1. GET /health
-[cite_start]Returns the status of the API and the registered official email[cite: 23].
-- **Response**:
-  ```json
-  {
-    "is_success": true,
-    "official_email": "gauri1742.be23@chitkara.edu.in"
-  }
